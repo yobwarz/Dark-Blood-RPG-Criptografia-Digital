@@ -2,7 +2,7 @@
   "id": "sangue-escuro-criptografia",
   "title": "Sangue Escuro: Criptografia Digital",
   "description": "Selos de Protocolo com sequências de perícias, concentração, auxílio, chaves individuais e etapas ocultas. Auxiliar opcional para todas as expansões.",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "authors": [
     {
       "name": "Yob Warz",
@@ -38,8 +38,11 @@
       "tipo": "auxiliar"
     }
   },
-  "license": "LICENSE",
+  "license": "https://github.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/blob/main/LICENSE.md",
+  "readme": "https://github.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/blob/main/README.md",
+  "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/issues",
+  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/releases",
   "url": "https://github.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital",
   "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/main/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/v0.2.1/dist/sangue-escuro-criptografia.zip"
+  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criptografia-Digital/v0.2.3/dist/sangue-escuro-criptografia.zip"
 }
